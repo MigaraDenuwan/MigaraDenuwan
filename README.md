@@ -214,11 +214,23 @@
 
 <p align="center">
 
-<a href="https://franklin-frontend.onrender.com">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=migaradenuwan&repo=Franklin&theme=radical&hide_border=true" />
+<a href="https://support.synexint.com/">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=migaradenuwan&repo=NEXORA-Ticketing-System&theme=radical&hide_border=true&cache_seconds=0" />
 </a>
 
-<a href="https://www.trustenergysolutionslanka.com">
+<a href="https://elvoperations.synexint.com/">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=migaradenuwan&repo=NEXORA&theme=radical&hide_border=true&cache_seconds=0" />
+</a>
+
+<a href="https://daylight-3674.onrender.com/">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=migaradenuwan&repo=Daylight&theme=radical&hide_border=true&cache_seconds=0" />
+</a>
+
+<a href="https://franklin-frontend.onrender.com">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=migaradenuwan&repo=Franklin&theme=radical&hide_border=true&cache_seconds=0" />
+</a>
+
+<a href="https://trust-energy-solution-new.onrender.com">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=migaradenuwan&repo=Trust-Energy-Solution&theme=radical&hide_border=true&cache_seconds=0" />
 </a>
 
